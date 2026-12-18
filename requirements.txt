@@ -1,0 +1,15 @@
+data==0.4
+einops==0.8.1
+ftfy==6.3.1
+h5py==3.14.0
+matplotlib>=3.9.0
+numpy==2.3.3
+Pillow==11.3.0
+pycountry==24.6.1
+regex==2025.7.31
+scipy==1.16.2
+setuptools==78.1.1
+torch>=2.8.0
+torchvision>=0.23.0
+transformers>=4.57.1
+tqdm==4.67.1

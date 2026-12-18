@@ -1,0 +1,17 @@
+data/
+demo/
+
+__pycache__/
+*.pyc
+
+# Local datasets and pretrained model weights
+datasets/
+cifar-100/
+VIT_b32/*.bin
+VIT_b32/*.h5
+VIT_b32/*.msgpack
+VIT_b32/*.safetensors
+
+# Generated evaluation artifacts and temporary files
+VIT_b32/outputs/
+.tmp_*
