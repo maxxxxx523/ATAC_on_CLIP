@@ -1,5 +1,14 @@
+> [!IMPORTANT]
+> **复现声明 / Reproduction notice**
+>
+> 本仓库是对论文 **ATAC: Augmentation-Based Test-Time Adversarial Correction for CLIP** 的独立复现，**不是原作者的官方仓库**。原论文、原始方法及相关成果归原作者所有。
+>
+> **原作者 / Original authors:** [Linxiang Su](https://arxiv.org/search/?query=Linxiang+Su&searchtype=author) and [András Balogh](https://arxiv.org/search/?query=Andr%C3%A1s+Balogh&searchtype=author)
+>
+> This repository is an independent reproduction of the paper and is not the original authors' official repository. All credit for the original work belongs to its authors.
+
 # ATAC: Augmentation-Based Test-Time Adversarial Correction for CLIP
-This is the official code of our work accepted at CVPR2026 AdvML workshop:
+This repository reproduces the work accepted at the CVPR 2026 AdvML workshop:
 
 ATAC: Augmentation-Based Test-Time Adversarial Correction for CLIP
 
